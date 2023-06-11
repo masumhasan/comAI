@@ -8,6 +8,8 @@ from langchain.indexes import VectorstoreIndexCreator
 import os
 from apikey import OPENAI_API_KEY
 
+import utils.transport
+import utils.session
 os.environb[b"OPEN_AI_KEY"] = OPENAI_API_KEY.encode()
 
 urls = [
@@ -33,3 +35,5 @@ def reply(item: Item):
         return response
     except:
         return {"message": "Some Error Occurred"}
+
+
